@@ -1,0 +1,19 @@
+server:
+  port: 8201
+spring:
+  application:
+    name: service-hosp
+    # 环境设置：dev、test、prod spring.profiles.active=dev
+  profiles:
+    active: dev
+
+  datasource:
+    driver-class-name: com.mysql.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/yygh_hosp?useSSL=false
+    username: root
+    password: root
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss   # json的全局时间格式
+    time-zone: GMT+8
+mybatis-plus:
+  mapper-locations: classpath:mappers/*.xml
