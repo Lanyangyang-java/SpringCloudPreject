@@ -6,22 +6,52 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="service-cmn" />
+        <module name="server-gateway" />
+        <module name="service-msm" />
+        <module name="service-cmn-client" />
+        <module name="service-user" />
         <module name="service-utils" />
         <module name="model" />
         <module name="common-utils" />
+        <module name="service-oss" />
         <module name="service-hosp" />
-        <module name="service-user" />
+        <module name="hospital-manage" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel target="8">
       <module name="common" target="1.8" />
       <module name="common-utils" target="1.8" />
-      <module name="model" target="1.8" />
-      <module name="service" target="1.8" />
-      <module name="service-hosp" target="1.8" />
-      <module name="service-user" target="1.8" />
+      <module name="hospital-manage" target="1.8" />
+      <module name="model" target="8" />
+      <module name="server-gateway" target="8" />
+      <module name="service" target="8" />
+      <module name="service-client" target="8" />
+      <module name="service-cmn" target="8" />
+      <module name="service-cmn-client" target="8" />
+      <module name="service-gateway" target="1.8" />
+      <module name="service-hosp" target="8" />
+      <module name="service-msm" target="8" />
+      <module name="service-oss" target="8" />
+      <module name="service-user" target="8" />
       <module name="service-utils" target="1.8" />
       <module name="yygh_parent" target="1.8" />
     </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="common" options="" />
+      <module name="common-utils" options="-parameters" />
+      <module name="hospital-manage" options="-parameters" />
+      <module name="model" options="-parameters" />
+      <module name="server-gateway" options="-parameters" />
+      <module name="service-cmn" options="-parameters" />
+      <module name="service-cmn-client" options="-parameters" />
+      <module name="service-hosp" options="-parameters" />
+      <module name="service-msm" options="-parameters" />
+      <module name="service-oss" options="-parameters" />
+      <module name="service-user" options="-parameters" />
+      <module name="service-utils" options="-parameters" />
+    </option>
   </component>
 </project>
