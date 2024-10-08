@@ -131,10 +131,15 @@ public class DepartmentServiceImpl implements DepartmentService {
     @Override
     public String getDepName(String hoscode, String depcode) {
         Department department = departmentRepository.getDepartmentByHoscodeAndDepcode(hoscode, depcode);
-        if (department !=null){
+        if (department != null) {
             return department.getDepname();
         }
         return null;
+    }
+
+    @Override
+    public Department getDepartment(String hoscode, String depcode) {
+        return departmentRepository.getDepartmentByHoscodeAndDepcode(hoscode, depcode);
     }
 
 }

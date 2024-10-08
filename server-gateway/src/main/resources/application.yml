@@ -40,6 +40,11 @@ spring:
           predicates:
             - Path=/*/oss/**   #断言,路径相匹配的进行路由
 
+        - id: service-order
+            uri: lb://service-order
+            predicates:
+              - Path=/*/order/**   #断言,路径相匹配的进行路由
+
     # nacos服务地址
     nacos:
       discovery:
